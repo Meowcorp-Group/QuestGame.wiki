@@ -39,4 +39,4 @@ Linux, Windows, and Mac*
 ## User Experience
 
 ## Timeline
-The timeline is available at the [GitHub Projects page]()<sup>link not found?</sup>
+The timeline is available at the [GitHub Projects page](https://github.com/orgs/Meowcorp-Group/projects/4)
