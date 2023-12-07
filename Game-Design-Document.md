@@ -1,22 +1,22 @@
+<!-- omit from toc -->
 # QuestGame
+<!-- omit from toc -->
 ## Table of Contents
-- [QuestGame](#questgame)
-	- [Table of Contents](#table-of-contents)
-	- [Introduction](#introduction)
-		- [Summary](#summary)
-		- [Inspiration](#inspiration)
-			- [Deltarune](#deltarune)
-			- [Life is Strange](#life-is-strange)
-		- [Gameplay](#gameplay)
-		- [Genre](#genre)
-		- [Platform](#platform)
-		- [Development software](#development-software)
-		- [Licensing and Distribution](#licensing-and-distribution)
-	- [Concept](#concept)
-	- [Art](#art)
-	- [Audio](#audio)
-	- [User Experience](#user-experience)
-	- [Timeline](#timeline)
+- [Introduction](#introduction)
+	- [Summary](#summary)
+	- [Inspiration](#inspiration)
+		- [Deltarune](#deltarune)
+		- [Life is Strange](#life-is-strange)
+	- [Gameplay](#gameplay)
+	- [Genre](#genre)
+	- [Platform](#platform)
+	- [Development software](#development-software)
+	- [Licensing and Distribution](#licensing-and-distribution)
+- [Concept](#concept)
+- [Art](#art)
+- [Audio](#audio)
+- [User Experience](#user-experience)
+- [Timeline](#timeline)
 
 ## Introduction
 
