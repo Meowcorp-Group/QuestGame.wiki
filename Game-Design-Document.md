@@ -25,6 +25,9 @@
 
 ### Inspiration
 
+> [!TIP]
+> Click on the game's image to be taken to it's store page.
+
 #### Heartbound
 
 <table>
