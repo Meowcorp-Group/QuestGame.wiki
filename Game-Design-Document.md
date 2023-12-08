@@ -96,6 +96,9 @@ Linux, Windows, and Mac*
 
 ## Concept
 
+#### Player Design
+Alright, player design. Where do I begin with, oh yeah, in the files, you might stumble upon a png file of the base player character model. Do you know what the base model of the player is based on? If you look closely, it feels like the model is strangely familiar to perhaps one of the games you have played, but what is it? Now, let me give you a short history of what the character base looks like in the earlier versions of it. A little fun fact, it was inspired by Roblox's old character design or what the people of Roblox would refer to as R6. Yeah, that's why the older versions of the character base looks just a bit like the aforementioned design, to which the style kind of adapts to the character base we have now.
+
 ## Art
 
 ## Audio
