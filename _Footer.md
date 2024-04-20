@@ -1,1 +1,1 @@
-with eyes as dead as mine it's fine it's normal people things just to lie here in silence
+fill your hands with grains of sand
